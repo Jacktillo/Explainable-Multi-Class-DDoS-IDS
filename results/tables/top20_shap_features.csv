@@ -1,0 +1,21 @@
+Feature,Mean_SHAP_Value
+Packet Length Min,0.6886297
+Flow IAT Std,0.36402068
+Flow Bytes/s,0.3045552
+Flow Duration,0.2965415
+Avg Packet Size,0.28970534
+Fwd Packets Length Total,0.281893
+Fwd Packet Length Max,0.24983138
+Packet Length Max,0.23043083
+Fwd Packet Length Mean,0.18753462
+Fwd Packet Length Min,0.18504041
+Packet Length Mean,0.18295723
+ACK Flag Count,0.17371708
+Fwd Packet Length Std,0.15540957
+Init Fwd Win Bytes,0.1496175
+Fwd Seg Size Min,0.13790196
+Flow IAT Max,0.13770069
+Fwd Header Length,0.10298758
+Flow IAT Mean,0.09977238
+Fwd Packets/s,0.09310409
+Packet Length Std,0.0808039
